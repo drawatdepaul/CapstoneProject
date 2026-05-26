@@ -1,0 +1,50 @@
+Vendor Risk Wiki Page
+=====================
+
+Vendor Name: TPV Supplier Group
+Vendor ID: V2003
+
+Overview
+--------
+TPV Supplier Group is a vendor record associated with contract C-003 in China.
+It is categorized as a Device Supplier vendor under a Master Supplier / Procurement Framework.
+
+Structured Financial / Risk Profile
+-----------------------------------
+- Country: China
+- Annual Spend USD: 620000
+- Late Payments: No
+- Contract Risk Flag: Yes
+- Compliance Risk Flag: No
+- Overall Risk Label: Medium
+- Related Contract ID: C-003
+
+Contract and Governance Signals
+-------------------------------
+- Contract Type: Master Supplier / Procurement Framework
+- Vendor Category: Device Supplier
+- Termination Clause Strength: Strong
+- Payment Term Days: 
+- Late Payment Interest Flag: No
+- Indemnity Flag: Unknown
+- Audit Rights Flag: No
+- Data Privacy Flag: No
+- Security Breach Notification Flag: No
+- Anti-Corruption Flag: No
+- Subcontracting Restriction Flag: Yes
+- Insurance Requirement Flag: No
+- Background Check Flag: No
+- Regulatory Compliance Flag: No
+
+Risk Summary
+------------
+TPV Supplier Group is associated with contract-related risk. The overall recorded risk label is Medium.
+
+Contract Notes
+--------------
+Commercial procurement framework with arm's-length pricing, price benchmarking, renewal, termination cure period, and distribution restrictions.
+
+Possible Interpretation
+-----------------------
+This vendor should be reviewed together with related contract terms, policy requirements,
+and any additional enterprise evidence before making a final vendor risk decision.

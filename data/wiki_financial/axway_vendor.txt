@@ -1,0 +1,50 @@
+Vendor Risk Wiki Page
+=====================
+
+Vendor Name: Axway Vendor
+Vendor ID: V2007
+
+Overview
+--------
+Axway Vendor is a vendor record associated with contract C-007 in United States.
+It is categorized as a Software / Services vendor under a Vendor Master Services Agreement.
+
+Structured Financial / Risk Profile
+-----------------------------------
+- Country: United States
+- Annual Spend USD: 720000
+- Late Payments: No
+- Contract Risk Flag: Yes
+- Compliance Risk Flag: Yes
+- Overall Risk Label: High
+- Related Contract ID: C-007
+
+Contract and Governance Signals
+-------------------------------
+- Contract Type: Vendor Master Services Agreement
+- Vendor Category: Software / Services
+- Termination Clause Strength: Strong
+- Payment Term Days: 60
+- Late Payment Interest Flag: No
+- Indemnity Flag: Yes
+- Audit Rights Flag: No
+- Data Privacy Flag: Yes
+- Security Breach Notification Flag: Yes
+- Anti-Corruption Flag: Yes
+- Subcontracting Restriction Flag: Yes
+- Insurance Requirement Flag: Yes
+- Background Check Flag: No
+- Regulatory Compliance Flag: Yes
+
+Risk Summary
+------------
+Axway Vendor is associated with contract-related risk, compliance-related risk, data privacy obligations, anti-corruption obligations, regulatory compliance requirements. The overall recorded risk label is High.
+
+Contract Notes
+--------------
+Compact but strong MSA with deliverable ownership, 72-hour security breach notice, indemnity, warranties, and anti-corruption obligations.
+
+Possible Interpretation
+-----------------------
+This vendor should be reviewed together with related contract terms, policy requirements,
+and any additional enterprise evidence before making a final vendor risk decision.

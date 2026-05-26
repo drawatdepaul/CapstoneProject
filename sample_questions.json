@@ -1,0 +1,24 @@
+{
+  "Simple Lookup Questions": [
+    "Which vendors have audit rights?",
+    "How many vendors have late payments?",
+    "Which vendors have data privacy clauses?",
+    "Which vendors require background checks?",
+    "Which vendors have anti-corruption clauses?"
+  ],
+  "Medium Complexity Questions": [
+    "Which vendors have compliance issues?",
+    "List vendors with high contract risk.",
+    "Which vendors have both audit rights and compliance risk?",
+    "Which vendors have insurance requirements and regulatory compliance flags?",
+    "Which vendors have high annual spend and late payments?"
+  ],
+  "High Complexity Questions": [
+    "Which vendors should be prioritized for review based on contract risk, compliance controls, and financial indicators?",
+    "Which vendors present the highest overall risk considering contract clauses, compliance requirements, and payment behavior?",
+    "Identify vendors with both financial risk and weak compliance controls.",
+    "Which vendors require deeper compliance review based on policy, contract, and financial evidence?",
+    "Compare vendors across contract risk, compliance risk, and financial risk, and recommend which ones need immediate review.",
+    "Which vendors pose the highest operational and compliance risk due to weak contract protections, regulatory compliance gaps, and late payment behavior, and why should they be prioritized for review?"
+  ]
+}

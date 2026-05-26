@@ -1,0 +1,16 @@
+question,expected_agents,query_type,expected_answer
+Which vendors have audit rights?,financial_sql_agent,structured,Hawaii IT Supplier;IBM Titanium Vendor;SyraHealth Vendor;WIC Retail Vendor
+Which vendors have anti-corruption clauses?,financial_sql_agent,structured,Meriplex Solutions;SyraHealth Vendor;Axway Vendor
+Which vendors require background checks?,financial_sql_agent,structured,Hawaii IT Supplier;Meriplex Solutions
+Which vendors have data privacy obligations?,financial_sql_agent,structured,ActionAid Supplier;IBM Titanium Vendor;SyraHealth Vendor;Axway Vendor;WIC Retail Vendor
+Which vendors are high risk?,financial_sql_agent,structured,Beta Industrial Components Ltd.;Gamma Global Sourcing FZE;Axway Vendor;WIC Retail Vendor
+Which vendors are high risk and have audit rights?,financial_sql_agent,structured,IBM Titanium Vendor;SyraHealth Vendor;WIC Retail Vendor
+Which vendors have compliance risk but no late payments?,financial_sql_agent,structured,Gamma Global Sourcing FZE;Axway Vendor
+Summarize the risk profile of Axway Vendor,financial_wiki_agent,rag,Axway Vendor
+Why is WIC Retail Vendor high risk?,financial_wiki_agent,rag,WIC Retail Vendor
+Describe the contractual and compliance profile of SyraHealth Vendor,financial_wiki_agent,rag,SyraHealth Vendor
+Which vendors have strong termination clauses and compliance risk?,financial_sql_agent;financial_wiki_agent,multi,Meriplex Solutions;Axway Vendor
+Which vendors require enhanced review under the policy?,financial_wiki_agent,rag,Axway Vendor;WIC Retail Vendor;Gamma Global Sourcing FZE
+Which vendors present contractual risk but no late payments?,financial_sql_agent,structured,Gamma Global Sourcing FZE
+Compare Axway Vendor and WIC Retail Vendor from a risk perspective,financial_wiki_agent,rag,Axway Vendor;WIC Retail Vendor
+Which vendors should be prioritized for review and why?,financial_wiki_agent,rag,Axway Vendor;WIC Retail Vendor;Gamma Global Sourcing FZE;Beta Industrial Components Ltd.

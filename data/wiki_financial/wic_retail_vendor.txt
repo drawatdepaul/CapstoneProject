@@ -1,0 +1,50 @@
+Vendor Risk Wiki Page
+=====================
+
+Vendor Name: WIC Retail Vendor
+Vendor ID: V2008
+
+Overview
+--------
+WIC Retail Vendor is a vendor record associated with contract C-008 in United States.
+It is categorized as a Government Program Vendor vendor under a Regulatory / Program Vendor Agreement.
+
+Structured Financial / Risk Profile
+-----------------------------------
+- Country: United States
+- Annual Spend USD: 300000
+- Late Payments: No
+- Contract Risk Flag: Yes
+- Compliance Risk Flag: Yes
+- Overall Risk Label: High
+- Related Contract ID: C-008
+
+Contract and Governance Signals
+-------------------------------
+- Contract Type: Regulatory / Program Vendor Agreement
+- Vendor Category: Government Program Vendor
+- Termination Clause Strength: Strong
+- Payment Term Days: 
+- Late Payment Interest Flag: No
+- Indemnity Flag: No
+- Audit Rights Flag: Yes
+- Data Privacy Flag: Yes
+- Security Breach Notification Flag: No
+- Anti-Corruption Flag: No
+- Subcontracting Restriction Flag: Yes
+- Insurance Requirement Flag: No
+- Background Check Flag: No
+- Regulatory Compliance Flag: Yes
+
+Risk Summary
+------------
+WIC Retail Vendor is associated with contract-related risk, compliance-related risk, audit rights obligations, data privacy obligations, regulatory compliance requirements. The overall recorded risk label is High.
+
+Contract Notes
+--------------
+Highly compliance-heavy agreement with sanctions, audits, monitoring, inventory controls, customer confidentiality, and immediate adverse action triggers.
+
+Possible Interpretation
+-----------------------
+This vendor should be reviewed together with related contract terms, policy requirements,
+and any additional enterprise evidence before making a final vendor risk decision.

@@ -1,0 +1,3 @@
+system,avg_answer_coverage,avg_grounding_score,avg_completeness_score,avg_contradiction_score,total_questions
+Multi-Agent,0.0,9.266666666666667,8.666666666666666,9.733333333333333,15
+Single-Agent,0.0,10.0,10.0,10.0,15

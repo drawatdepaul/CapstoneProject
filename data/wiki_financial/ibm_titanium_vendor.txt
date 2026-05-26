@@ -1,0 +1,50 @@
+Vendor Risk Wiki Page
+=====================
+
+Vendor Name: IBM Titanium Vendor
+Vendor ID: V2004
+
+Overview
+--------
+IBM Titanium Vendor is a vendor record associated with contract C-004 in Hong Kong.
+It is categorized as a Technology Services vendor under a Technical Service / Supplier Base Agreement.
+
+Structured Financial / Risk Profile
+-----------------------------------
+- Country: Hong Kong
+- Annual Spend USD: 900000
+- Late Payments: No
+- Contract Risk Flag: Yes
+- Compliance Risk Flag: Yes
+- Overall Risk Label: High
+- Related Contract ID: C-004
+
+Contract and Governance Signals
+-------------------------------
+- Contract Type: Technical Service / Supplier Base Agreement
+- Vendor Category: Technology Services
+- Termination Clause Strength: Strong
+- Payment Term Days: 
+- Late Payment Interest Flag: No
+- Indemnity Flag: Yes
+- Audit Rights Flag: Yes
+- Data Privacy Flag: Yes
+- Security Breach Notification Flag: No
+- Anti-Corruption Flag: No
+- Subcontracting Restriction Flag: No
+- Insurance Requirement Flag: No
+- Background Check Flag: No
+- Regulatory Compliance Flag: Yes
+
+Risk Summary
+------------
+IBM Titanium Vendor is associated with contract-related risk, compliance-related risk, audit rights obligations, data privacy obligations, regulatory compliance requirements. The overall recorded risk label is High.
+
+Contract Notes
+--------------
+Strong on acceptance criteria, taxes, harmful code, export/import compliance, IP ownership, and third-party claim indemnity.
+
+Possible Interpretation
+-----------------------
+This vendor should be reviewed together with related contract terms, policy requirements,
+and any additional enterprise evidence before making a final vendor risk decision.

@@ -1,0 +1,50 @@
+# Final Multi-Agent Evaluation Results
+
+## Overall Metrics
+- Total Questions: 15
+- Average Grounding Score: 9.40
+- Average Completeness Score: 8.93
+- Average Contradiction Score: 10.00
+- Average Reasoning Score: 6.00
+- Average Cross-Source Synthesis Score: 5.33
+- Average Planner Quality Score: 8.13
+- Average Answer Coverage: 0.77
+- Average Precision: 0.80
+- Average Recall: 0.77
+- Average F1 Score: 0.78
+
+## Planner Performance
+- Exact Agent Match Count: 8/15
+- Exact Agent Match Percentage: 53.3%
+
+## Validator Decisions
+- Approve: 15
+- Approve with Warnings: 0
+- Reject: 0
+
+## Critic Decisions
+- Approve: 10
+- Approve with Warnings: 5
+- Reject: 0
+
+## Final Pipeline Decisions
+- Approve: 10
+- Approve with Warnings: 4
+- Reject: 1
+- Abstain: 0
+- Error: 0
+
+## Acceptable Answers
+Threshold rule:
+- Grounding Score >= 8
+- Completeness Score >= 8
+- Contradiction Score >= 8
+
+- Acceptable Count: 14/15
+- Acceptable Percentage: 93.3%
+
+## Low Coverage Questions
+- Which vendors are high risk? | coverage=0.0 | missing=Beta Industrial Components Ltd.; Gamma Global Sourcing FZE; Axway Vendor; WIC Retail Vendor
+- Which vendors are high risk and have audit rights? | coverage=0.0 | missing=IBM Titanium Vendor; SyraHealth Vendor; WIC Retail Vendor
+- Which vendors require enhanced review under the policy? | coverage=0.0 | missing=Axway Vendor; WIC Retail Vendor; Gamma Global Sourcing FZE
+- Which vendors should be prioritized for review and why? | coverage=0.5 | missing=Axway Vendor; WIC Retail Vendor

@@ -1,0 +1,4 @@
+Vendor_ID,Vendor_Name,Country,Annual_Spend_USD,Late_Payment_Flag,Contract_Risk_Flag,Compliance_Risk_Flag,Overall_Risk_Label,Related_Contract_ID
+V1001,Alpha Office Supplies LLC,United States,420000,No,No,No,Low,C-ALPHA-001
+V1002,Beta Industrial Components Ltd.,Mexico,1850000,Yes,Yes,No,High,C-BETA-014
+V1003,Gamma Global Sourcing FZE,United Arab Emirates,2450000,No,Yes,Yes,High,C-GAMMA-021

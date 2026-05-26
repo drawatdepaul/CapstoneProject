@@ -1,0 +1,2 @@
+question,expected_agents,query_type,expected_answer
+Which vendors have audit rights?,financial_sql_agent,structured,Hawaii IT Supplier;IBM Titanium Vendor;SyraHealth Vendor;WIC Retail Vendor
